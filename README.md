@@ -198,13 +198,13 @@ Traditional recommenders often produce repetitive results.
 
 | Metric | Score |
 |----------|----------|
-| Precision@5 | 75.17% |
-| Recall@5 | 72.00% |
-| NDCG@5 | 65.03% |
-| MAP@5 | 52.96% |
-| Hit Rate@5 | 100.00% |
-| Coverage | 59.50% |
-| Diversity | 41.03% |
+| Precision@5 | 76.97% |
+| Recall@5 | 74.47% |
+| NDCG@5 | 67.21% |
+| MAP@5 | 54.81% |
+| Hit Rate@5 | 97.96% |
+| Coverage | 64.50% |
+| Diversity | 45.65% |
 
 ---
 
@@ -224,7 +224,8 @@ Traditional recommenders often produce repetitive results.
 
 
 ### Metrics Analysis
-<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/e6c90aea-882f-4f5e-979e-f6b881251835" />
+<img width="950" height="502" alt="image" src="https://github.com/user-attachments/assets/be2e1750-1d84-4a50-add9-4ed9e3d9771e" />
+
 
 
 
@@ -320,3 +321,4 @@ Passionate about:
 - Built a complete **full-stack AI recommendation platform**
 
 If you found this project interesting, consider giving it a ⭐ on GitHub.
+
